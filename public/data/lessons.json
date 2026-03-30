@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "React Course",
+    "lessons": [
+      { "id": 1, "title": "Intro", "duration": 10, "progress": 100 },
+      { "id": 2, "title": "Hooks", "duration": 22, "progress": 40 }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "JavaScript Advanced",
+    "lessons": [
+      { "id": 1, "title": "OOP", "duration": 18, "progress": 80 },
+      { "id": 2, "title": "Async", "duration": 25, "progress": 10 }
+    ]
+  }
+]
